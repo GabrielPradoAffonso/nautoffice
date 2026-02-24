@@ -14,15 +14,15 @@ import {
 import { cn } from "@/lib/utils";
 
 const navItems = [
-  { title: "Dashboard", icon: LayoutDashboard, path: "/" },
-  { title: "Clients", icon: Users, path: "/clients" },
-  { title: "Boats", icon: Ship, path: "/boats" },
-  { title: "Services", icon: Wrench, path: "/services" },
-  { title: "Documents", icon: FileText, path: "/documents" },
-  { title: "Calendar", icon: CalendarDays, path: "/calendar" },
-  { title: "Finance", icon: DollarSign, path: "/finance" },
-  { title: "Reports", icon: BarChart3, path: "/reports" },
-  { title: "Settings", icon: Settings, path: "/settings" },
+  { title: "Painel", icon: LayoutDashboard, path: "/" },
+  { title: "Clientes", icon: Users, path: "/clients" },
+  { title: "Embarcações", icon: Ship, path: "/boats" },
+  { title: "Serviços", icon: Wrench, path: "/services" },
+  { title: "Documentos", icon: FileText, path: "/documents" },
+  { title: "Calendário", icon: CalendarDays, path: "/calendar" },
+  { title: "Financeiro", icon: DollarSign, path: "/finance" },
+  { title: "Relatórios", icon: BarChart3, path: "/reports" },
+  { title: "Configurações", icon: Settings, path: "/settings" },
 ];
 
 export function AppSidebar() {
@@ -36,8 +36,8 @@ export function AppSidebar() {
           <Anchor className="h-5 w-5 text-sidebar-accent-foreground" />
         </div>
         <div>
-          <h1 className="text-sm font-semibold text-sidebar-primary">NautOffice</h1>
-          <p className="text-[11px] text-sidebar-muted">Marine Management</p>
+        <h1 className="text-sm font-semibold text-sidebar-primary">NautOffice</h1>
+          <p className="text-[11px] text-sidebar-muted">Gestão Náutica</p>
         </div>
       </div>
 

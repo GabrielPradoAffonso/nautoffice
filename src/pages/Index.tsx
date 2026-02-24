@@ -10,37 +10,37 @@ const Index = () => {
     <DashboardLayout>
       {/* Page header */}
       <div className="mb-6">
-        <h1 className="text-xl font-bold text-foreground">Dashboard</h1>
-        <p className="text-sm text-muted-foreground">Welcome back. Here's your office overview.</p>
+        <h1 className="text-xl font-bold text-foreground">Painel</h1>
+        <p className="text-sm text-muted-foreground">Bem-vindo de volta. Aqui está o resumo do seu escritório.</p>
       </div>
 
       {/* KPI Cards */}
       <div className="mb-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <KpiCard
-          title="Total Clients"
+          title="Total de Clientes"
           value="348"
-          change="+12 this month"
+          change="+12 este mês"
           changeType="positive"
           icon={Users}
         />
         <KpiCard
-          title="Active Processes"
+          title="Processos Ativos"
           value="42"
-          change="6 started today"
+          change="6 iniciados hoje"
           changeType="neutral"
           icon={ClipboardList}
         />
         <KpiCard
-          title="Overdue Tasks"
+          title="Tarefas Atrasadas"
           value="3"
-          change="-2 from last week"
+          change="-2 desde a semana passada"
           changeType="positive"
           icon={AlertTriangle}
         />
         <KpiCard
-          title="Monthly Revenue"
-          value="€38,900"
-          change="+10.5% vs last month"
+          title="Receita Mensal"
+          value="€38.900"
+          change="+10,5% vs mês anterior"
           changeType="positive"
           icon={DollarSign}
         />
