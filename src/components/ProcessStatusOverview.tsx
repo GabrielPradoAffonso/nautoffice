@@ -14,8 +14,8 @@ export function ProcessStatusOverview() {
   return (
     <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
       <div className="mb-4">
-        <h3 className="text-sm font-semibold text-card-foreground">Process Status</h3>
-        <p className="text-xs text-muted-foreground">Current distribution</p>
+        <h3 className="text-sm font-semibold text-card-foreground">Estado dos Processos</h3>
+        <p className="text-xs text-muted-foreground">Distribuição atual</p>
       </div>
       <div className="space-y-3">
         {statusSummary.map(({ status, count }) => (

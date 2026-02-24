@@ -10,25 +10,25 @@ import {
 
 const data = [
   { month: "Jan", revenue: 18500 },
-  { month: "Feb", revenue: 22300 },
+  { month: "Fev", revenue: 22300 },
   { month: "Mar", revenue: 19800 },
-  { month: "Apr", revenue: 25100 },
-  { month: "May", revenue: 28400 },
+  { month: "Abr", revenue: 25100 },
+  { month: "Mai", revenue: 28400 },
   { month: "Jun", revenue: 24700 },
   { month: "Jul", revenue: 31200 },
-  { month: "Aug", revenue: 29800 },
-  { month: "Sep", revenue: 33500 },
-  { month: "Oct", revenue: 30100 },
+  { month: "Ago", revenue: 29800 },
+  { month: "Set", revenue: 33500 },
+  { month: "Out", revenue: 30100 },
   { month: "Nov", revenue: 35200 },
-  { month: "Dec", revenue: 38900 },
+  { month: "Dez", revenue: 38900 },
 ];
 
 export function PerformanceChart() {
   return (
     <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
       <div className="mb-4">
-        <h3 className="text-sm font-semibold text-card-foreground">Monthly Performance</h3>
-        <p className="text-xs text-muted-foreground">Revenue overview for 2026</p>
+        <h3 className="text-sm font-semibold text-card-foreground">Desempenho Mensal</h3>
+        <p className="text-xs text-muted-foreground">Visão geral da receita em 2026</p>
       </div>
       <div className="h-64">
         <ResponsiveContainer width="100%" height="100%">
@@ -53,7 +53,7 @@ export function PerformanceChart() {
                 borderRadius: "8px",
                 fontSize: "12px",
               }}
-              formatter={(value: number) => [`€${value.toLocaleString()}`, "Revenue"]}
+              formatter={(value: number) => [`€${value.toLocaleString()}`, "Receita"]}
             />
             <Line
               type="monotone"
