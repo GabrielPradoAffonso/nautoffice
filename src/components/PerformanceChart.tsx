@@ -33,15 +33,15 @@ export function PerformanceChart() {
       <div className="h-64">
         <ResponsiveContainer width="100%" height="100%">
           <LineChart data={data}>
-            <CartesianGrid strokeDasharray="3 3" stroke="hsl(214 20% 90%)" />
+            <CartesianGrid strokeDasharray="3 3" stroke="hsl(0 0% 89%)" />
             <XAxis
               dataKey="month"
-              tick={{ fontSize: 12, fill: "hsl(215 12% 50%)" }}
+              tick={{ fontSize: 12, fill: "hsl(0 0% 40%)" }}
               axisLine={false}
               tickLine={false}
             />
             <YAxis
-              tick={{ fontSize: 12, fill: "hsl(215 12% 50%)" }}
+              tick={{ fontSize: 12, fill: "hsl(0 0% 40%)" }}
               axisLine={false}
               tickLine={false}
               tickFormatter={(v) => `€${(v / 1000).toFixed(0)}k`}
@@ -49,7 +49,7 @@ export function PerformanceChart() {
             <Tooltip
               contentStyle={{
                 backgroundColor: "hsl(0 0% 100%)",
-                border: "1px solid hsl(214 20% 90%)",
+                border: "1px solid hsl(0 0% 89%)",
                 borderRadius: "8px",
                 fontSize: "12px",
               }}
@@ -58,9 +58,9 @@ export function PerformanceChart() {
             <Line
               type="monotone"
               dataKey="revenue"
-              stroke="hsl(215 50% 23%)"
+              stroke="hsl(73 78% 63%)"
               strokeWidth={2}
-              dot={{ r: 3, fill: "hsl(215 50% 23%)" }}
+              dot={{ r: 3, fill: "hsl(73 78% 63%)" }}
               activeDot={{ r: 5 }}
             />
           </LineChart>
