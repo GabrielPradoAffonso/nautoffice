@@ -11,7 +11,10 @@ const statusConfig: Record<Status, { label: string; className: string }> = {
   "in-progress": { label: "Em Progresso", className: "bg-info/10 text-info" },
   pending: { label: "Pendente", className: "bg-warning/10 text-warning" },
   overdue: { label: "Atrasado", className: "bg-destructive/10 text-destructive" },
-  cancelled: { label: "Cancelado", className: "bg-muted text-muted-foreground" },
+  cancelled: {
+    label: "Cancelado",
+    className: "border border-border bg-background text-muted-foreground line-through",
+  },
 };
 
 export function StatusBadge({ status }: StatusBadgeProps) {

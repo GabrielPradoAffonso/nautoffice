@@ -58,9 +58,9 @@ export function PerformanceChart() {
             <Line
               type="monotone"
               dataKey="revenue"
-              stroke="hsl(73 78% 63%)"
+              stroke="hsl(var(--chart-1))"
               strokeWidth={2}
-              dot={{ r: 3, fill: "hsl(73 78% 63%)" }}
+              dot={{ r: 3, fill: "hsl(var(--chart-1))" }}
               activeDot={{ r: 5 }}
             />
           </LineChart>
