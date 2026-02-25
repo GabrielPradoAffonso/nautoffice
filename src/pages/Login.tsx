@@ -21,7 +21,7 @@ const Login = () => {
   const navigate = useNavigate();
   const location = useLocation();
 
-  const from = (location.state as { from?: Location })?.from?.pathname ?? "/";
+  const from = (location.state as { from?: Location })?.from?.pathname ?? "/dashboard";
 
   async function handleSubmit(e: FormEvent) {
     e.preventDefault();

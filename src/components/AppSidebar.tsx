@@ -19,7 +19,7 @@ const navItems = [
   {
     title: "Painel",
     icon: LayoutDashboard,
-    path: "/",
+    path: "/dashboard",
     roles: ["admin", "operator", "financial", "viewer"],
   },
   { title: "Clientes", icon: Users, path: "/clients", roles: ["admin", "operator", "financial", "viewer"] },
